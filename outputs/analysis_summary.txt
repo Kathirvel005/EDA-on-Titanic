@@ -1,0 +1,29 @@
+======================================================================
+INTERNCIRCLE DATA SCIENCE & AI INTERNSHIP - PROJECT 01
+EXPLORATORY DATA ANALYSIS (EDA) ON THE TITANIC DATASET
+======================================================================
+
+1. DATASET OVERVIEW
+   - Raw dataset shape: 891 rows x 15 columns
+   - Cleaned dataset shape: 891 rows x 15 columns
+   - Exact duplicate rows retained after investigation: 118
+   - Total survivors: 342 / 891 (38.38%)
+   - Total non-survivors: 549 / 891 (61.62%)
+
+2. RESEARCH QUESTION ANSWERS (COMPUTED FROM CLEANED DATA)
+   Q1 (Gender & Survival): Female passengers had a survival rate of 74.20%, compared with 18.89% for male passengers.
+   Q2 (Class & Survival): 1st class had a survival rate of 62.96%, 2nd class had 47.28%, and 3rd class had 24.24%.
+   Q3 (Age & Survival): Child: 57.97%, Teen: 42.86%, Adult: 36.05%, Middle-aged: 39.06%, Senior: 22.73%.
+
+3. FARE COMPARISON BY SURVIVAL
+   - Survivors: mean fare = £48.40, median fare = £26.00
+   - Non-survivors: mean fare = £22.12, median fare = £10.50
+
+4. SURVIVAL BY CLASS AND GENDER
+ pclass    sex  total_passengers  survivors  survival_rate  non_survivors  survival_pct
+      1 female                94         91          0.968              3         96.81
+      1   male               122         45          0.369             77         36.89
+      2 female                76         70          0.921              6         92.11
+      2   male               108         17          0.157             91         15.74
+      3 female               144         72          0.500             72         50.00
+      3   male               347         47          0.135            300         13.54
